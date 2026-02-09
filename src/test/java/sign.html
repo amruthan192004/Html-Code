@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+
+    <style>
+        /* Page styling */
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Form container */
+        .reg {
+            width: 350px;
+            margin: 100px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Heading */
+        #sign {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        /* Labels */
+        label {
+            font-weight: bold;
+        }
+
+        /* Input fields */
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"] {
+            width: 100%;
+            padding: 10px;
+            margin: 6px 0 12px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        /* Checkbox spacing */
+        input[type="checkbox"] {
+            margin-right: 5px;
+        }
+
+        /* Submit button */
+        .sub {
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* Button hover effect */
+        .sub:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<form class ="reg">
+    <h2 id = "sign">Sign in/Sign Up</h2>
+    <label>Name</label><br>
+    <input type="text" placeholder="Enter the name"> <br>
+    <label>Email</label><br>
+    <input type ="email" placeholder ="Enter your mail"> <br>
+    <label>Password</label><br>
+    <input type = "Password" placeholder ="Enter you password"> <br>
+    Mobile: <input type ="tel"placeholder=" Enter your phone"><br>
+    <input type = "checkbox"> Hello click me <br>
+    <button class ="sub">submit</button> <br>
+    <a href = "login.html">create account</a>
+
+    <p>
+        Already have an account?
+        <a href="login.html">Login</a>
+    </p>
+</form>
+
+</body>
+</html>
